@@ -3,7 +3,7 @@
 🎓 21-year-old college student  
 🛠️ I build useful apps and self-hosted services  
 🦊 Furry | Digital creature of the internet  
-📫 Reach me at [skylar@linuxmail.org](mailto:skylar@linuxmail.org)
+📫 Reach me at [skylar@skylar.rest](mailto:skylar@skylar.rest)
 
 ### 💻 Languages & Tools
 
